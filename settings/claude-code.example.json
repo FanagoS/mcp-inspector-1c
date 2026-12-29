@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "inspector": {
+      "type": "stdio",
+      "command": "C:\\MCPInspector\\mcp-inspector.exe",
+      "args": [
+        "--config",
+        "C:\\MCPInspector\\config.json"
+      ],
+      "env": {
+        "INSPECTOR_USER": "${INSPECTOR_USER}",
+        "INSPECTOR_PASSWORD": "${INSPECTOR_PASSWORD}"
+      }
+    }
+  }
+}
