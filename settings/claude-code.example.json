@@ -9,7 +9,9 @@
       ],
       "env": {
         "INSPECTOR_USER": "${INSPECTOR_USER}",
-        "INSPECTOR_PASSWORD": "${INSPECTOR_PASSWORD}"
+        "INSPECTOR_PASSWORD": "${INSPECTOR_PASSWORD}",
+        "INSPECTOR_READ_ONLY": "1",
+        "INSPECTOR_PRIVACY": "on"
       }
     }
   }

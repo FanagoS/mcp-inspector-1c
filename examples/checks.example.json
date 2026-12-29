@@ -1,0 +1,91 @@
+[
+  {
+    "name": "privacy",
+    "arguments": {
+      "base": "demo"
+    }
+  },
+  {
+    "name": "excel_compare",
+    "arguments": {
+      "base": "demo",
+      "file": "prices.xlsx",
+      "sheet": "Сверка",
+      "keys": [
+        "Артикул",
+        "Цвет"
+      ],
+      "amounts": [
+        "Сумма"
+      ],
+      "query": "ВЫБРАТЬ ПЕРВЫЕ 5 \"001\" КАК Артикул, \"Белый\" КАК Цвет, 125.53 КАК Сумма"
+    }
+  },
+  {
+    "name": "extension_hooks",
+    "arguments": {
+      "base": "demo",
+      "method": "Шаг"
+    }
+  },
+  {
+    "name": "role_diff",
+    "arguments": {
+      "base": "demo",
+      "left": [
+        "ЧтениеЗаказовКлиентовЗаявокНаВозвратТоваровОтКлиента"
+      ],
+      "right": [
+        "ДобавлениеИзменениеЗаказовКлиентов"
+      ],
+      "object": "ЗаказКлиента"
+    }
+  },
+  {
+    "name": "skd_check",
+    "arguments": {
+      "base": "demo",
+      "action": "preview",
+      "keys": [
+        "Код"
+      ],
+      "metric": "Сумма",
+      "steps": [
+        {
+          "name": "До",
+          "query": "ВЫБРАТЬ ПЕРВЫЕ 3 1 КАК Код, 12.34 КАК Сумма"
+        },
+        {
+          "name": "После",
+          "query": "ВЫБРАТЬ ПЕРВЫЕ 3 1 КАК Код, 55.67 КАК Сумма"
+        }
+      ]
+    }
+  },
+  {
+    "name": "upgrade_check",
+    "arguments": {
+      "base": "demo",
+      "method": "Шаг"
+    }
+  },
+  {
+    "name": "turnover_trace",
+    "arguments": {
+      "base": "demo",
+      "register": "ТоварыНаСкладах",
+      "resource": "ВНаличии",
+      "start": "2026-02-02",
+      "end": "2026-02-02",
+      "limit": 3
+    }
+  },
+  {
+    "name": "yaxunit_run",
+    "arguments": {
+      "base": "demo",
+      "action": "list",
+      "mode": "ui"
+    }
+  }
+]

@@ -1,14 +1,24 @@
 # MCP Inspector для 1С
 
-[![Версия 1.1.0](https://img.shields.io/badge/version-1.1.0-6554D9)](https://github.com/FanagoS/mcp-inspector-1c/releases) ![Windows x64](https://img.shields.io/badge/Windows-x64-155B80) [![Нейро 1С](https://img.shields.io/badge/Neuro-1C-00856B)](https://github.com/FanagoS/neuro-1c)
+[![Версия 1.9.1](https://img.shields.io/badge/version-1.9.1-6554D9)](https://github.com/FanagoS/mcp-inspector-1c/releases) ![Windows x64](https://img.shields.io/badge/Windows-x64-155B80) [![Нейро 1С](https://img.shields.io/badge/Neuro-1C-00856B)](https://github.com/FanagoS/neuro-1c)
 
 **Проверьте ответ ИИ по исходникам и данным 1С.** Inspector подключает помощника к выгрузке XML и BSL и к опубликованной базе через MCP (Model Context Protocol). Из чата можно открыть запрос отчёта, найти место расчёта и сверить итог с записями за выбранный день.
 
-**[Открыть на сайте](https://neuro-1c.ru/products/7) · [Быстрый старт](docs/start.md) · [Скачать примеры ZIP](https://github.com/FanagoS/mcp-inspector-1c/releases/download/v1.1.0/mcp-inspector-1c-starter.zip) · [Вопросы и ошибки](https://github.com/FanagoS/mcp-inspector-1c/issues/new/choose)**
+**[Открыть на сайте](https://neuro-1c.ru/products/7) · [Быстрый старт](docs/start.md) · [Скачать примеры ZIP](https://github.com/FanagoS/mcp-inspector-1c/releases/download/v1.9.1/mcp-inspector-1c-starter.zip) · [Вопросы и ошибки](https://github.com/FanagoS/mcp-inspector-1c/issues/new/choose)**
 
 [![Откуда лишние шесть часов в отчёте — открыть видео](assets/cover.jpg)](https://neuro-1c.ru/products/7#product-video)
 
 [▶ Смотреть демонстрацию](https://neuro-1c.ru/products/7#product-video) · [Условия и стоимость](https://neuro-1c.ru/products/7#price) · [Личный кабинет](https://account.neuro-1c.ru/licenses)
+
+*В видео показан учебный отчёт прежней версии. Пример с табелем по-прежнему работает. Новые проверки приведены ниже.*
+
+## Что проверить в 1.9.1
+
+Возьмите [учебную таблицу цен](examples/prices.csv). Для белого товара в Excel стоит 124,51 ₽, в 1С — 125,53 ₽. Сверка покажет разницу 1,02 ₽ и повтор ключа для другого цвета. [Как воспроизвести и проверить неполную выборку](docs/checks.md#excel).
+
+Ещё семь новых инструментов помогают скрыть типовые личные данные, сравнить роли, разобрать соединения СКД, найти перехватчики, оценить обновление, разложить оборот по документам и проверить форму через YAxUnit.
+
+[Переход с 1.1.0](docs/start.md#upgrade) · [Восемь примеров с контрольным результатом](docs/checks.md) · [Выпуск 1.9.1](https://github.com/FanagoS/mcp-inspector-1c/releases/tag/v1.9.1)
 
 ## Из обращения в проверяемый результат
 
@@ -18,6 +28,7 @@
 |---|---|---|
 | Найти отчёт | `code_search`, `code_read` | Имя объекта, модуль и макет в выгрузке |
 | Разобрать расчёт | `report_explain` | Выражение ресурса и поля соединения |
+| Проверить рост числа строк | `skd_check` | Первый шаг, на котором повторился ключ строки табеля |
 | Сверить данные | `code_execute` в режиме запроса | Одна запись на шесть часов встретилась в выборке дважды |
 | Проверить исправление | `regression_plan` | Случаи для сотрудника без проекта, с одним и несколькими проектами |
 
@@ -28,7 +39,7 @@
 
 </details>
 
-[Все 26 инструментов](docs/tools.md) · [Три сценария для чата](docs/cases.md) · [Задача с самопроверкой без установки](https://github.com/FanagoS/neuro-1c/blob/main/examples/hours.md)
+[Все 34 инструмента](docs/tools.md) · [Три сценария для чата](docs/cases.md) · [Задача с самопроверкой без установки](https://github.com/FanagoS/neuro-1c/blob/main/examples/hours.md)
 
 ## Подключение
 
