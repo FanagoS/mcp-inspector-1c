@@ -1,0 +1,50 @@
+[
+  {
+    "name": "task_analysis",
+    "arguments": {
+      "base": "demo",
+      "live": false,
+      "ticket": "В заказе клиента напомнить проверить адрес при смене способа доставки, но не при смене перевозчика"
+    }
+  },
+  {
+    "name": "impact_analysis",
+    "arguments": {
+      "base": "demo",
+      "live": false,
+      "method": "Документ.ЗаказКлиента.Форма.ФормаДокумента.МодульФормы.СпособМестоДоставкиПеревозчикПриИзменении",
+      "section": "calls",
+      "depth": 1
+    }
+  },
+  {
+    "name": "atlas_context",
+    "arguments": {
+      "base": "demo",
+      "action": "rules",
+      "query": "Документ.ЗаказКлиента"
+    }
+  },
+  {
+    "name": "bsl_check",
+    "arguments": {
+      "base": "demo",
+      "code": "ДоставкаТоваров.ЗаполнитьРеквизитыДоставки(Форма,,Объект);",
+      "context": "server"
+    }
+  },
+  {
+    "name": "extension_trial",
+    "arguments": {
+      "base": "demo",
+      "action": "list"
+    }
+  },
+  {
+    "name": "debug_session",
+    "arguments": {
+      "base": "demo",
+      "action": "list"
+    }
+  }
+]

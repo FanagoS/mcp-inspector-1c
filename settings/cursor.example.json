@@ -1,16 +1,18 @@
 {
   "mcpServers": {
     "inspector": {
-      "command": "C:\\MCPInspector\\mcp-inspector.exe",
+      "command": "<INSPECTOR_EXE>",
       "args": [
         "--config",
-        "C:\\MCPInspector\\config.json"
+        "<INSPECTOR_CONFIG>"
       ],
       "env": {
         "INSPECTOR_USER": "${env:INSPECTOR_USER}",
         "INSPECTOR_PASSWORD": "${env:INSPECTOR_PASSWORD}",
         "INSPECTOR_READ_ONLY": "1",
-        "INSPECTOR_PRIVACY": "on"
+        "INSPECTOR_PRIVACY": "on",
+        "INSPECTOR_METRICS": "0",
+        "ATLAS_METRICS": "0"
       }
     }
   }

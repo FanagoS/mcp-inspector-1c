@@ -1,25 +1,26 @@
 # MCP Inspector для 1С
 
-[![Версия 1.9.1](https://img.shields.io/badge/version-1.9.1-6554D9)](https://github.com/FanagoS/mcp-inspector-1c/releases) ![Windows x64](https://img.shields.io/badge/Windows-x64-155B80) [![Нейро 1С](https://img.shields.io/badge/Neuro-1C-00856B)](https://github.com/FanagoS/neuro-1c)
+[![Версия 1.10.0](https://img.shields.io/badge/version-1.10.0-6554D9)](https://github.com/FanagoS/mcp-inspector-1c/releases) ![Windows x64](https://img.shields.io/badge/Windows-x64-155B80) [![Нейро 1С](https://img.shields.io/badge/Neuro-1C-00856B)](https://github.com/FanagoS/neuro-1c)
 
 MCP Inspector подключает ИИ-ассистента к локальной выгрузке XML и BSL и к опубликованной базе 1С. Через MCP доступны поиск по коду, анализ метаданных, запросы к данным и диагностика отчётов.
 
-**[Открыть на сайте](https://neuro-1c.ru/products/7) · [Быстрый старт](docs/start.md) · [Скачать примеры ZIP](https://github.com/FanagoS/mcp-inspector-1c/releases/download/v1.9.1/mcp-inspector-1c-starter.zip) · [Вопросы и ошибки](https://github.com/FanagoS/mcp-inspector-1c/issues/new/choose)**
+**[Открыть на сайте](https://neuro-1c.ru/products/7) · [Быстрый старт](docs/start.md) · [Скачать примеры ZIP](https://github.com/FanagoS/mcp-inspector-1c/releases/download/v1.10.0/mcp-inspector-1c-starter.zip) · [Вопросы и ошибки](https://github.com/FanagoS/mcp-inspector-1c/issues/new/choose)**
 
-## [Что нового в 1.9.1](https://github.com/FanagoS/mcp-inspector-1c/releases/tag/v1.9.1)
+## [Что нового в 1.10.0](https://github.com/FanagoS/mcp-inspector-1c/releases/tag/v1.10.0)
 
-Восемь новых инструментов расширили набор MCP с 26 до 34.
+**Условие задачи.** При смене способа доставки в заказе нужно напомнить проверить адрес. При смене перевозчика напоминания быть не должно. Оба поля могут вызывать один обработчик. Как понять, куда добавить условие и как проверить обе ветви?
 
-- **Данные и отчёты** — сверка XLSX с 1С, поиск задвоений в запросе СКД и расшифровка оборотов по документам.
-- **Расширения** — карта перехватчиков и поиск методов, изменения которых могут нарушить работу расширений после обновления.
-- **Права и конфиденциальность** — сравнение ролей и ограничений RLS, маскирование распознанных ФИО, телефонов и ИНН.
-- **YAxUnit** — запуск модульных тестов и проверок форм через TestClient с указанием строки ошибки.
+1. Найдите поля, обработчик и вызов сервера через `task_analysis`. Сверьте последствия в `impact_analysis` и получите подтверждённые правила проекта через `atlas_context`.
+2. Проверьте имена и параметры с помощью `bsl_check`. Выберите готовый проект расширения и разрешённые тесты для `extension_trial`.
+3. Через `debug_session` сравните остановки в управляемом клиенте и ServerEmulation на изолированной файловой копии.
 
-**Исправления.** Карточки Атласа с длинными числовыми фрагментами в идентификаторе открываются из поиска. При запуске Атласа учитывается `ATLAS_METRICS=0`.
+[Пройти пример по шагам](docs/development.md) · [Примеры MCP в JSON](examples/development.example.json) · [Все 37 инструментов](docs/tools.md)
 
-**Совместимость.** Сохраняются `config.json` и расширение `NI_Inspector` 1.0.1. Inspector работает с Атласом кода 1.2.6 и 1.8.0.
+**Проверка данных.** Исправлены пять операций. Если журнал или таблица пришли в повреждённом виде, это больше не выглядит как отсутствие записей. Сведения о конфигурации и типе формы зависят от подтверждённого источника. [Как читать ошибки и ограничения выборки](docs/development.md#limits).
 
-[Полный список изменений](CHANGELOG.md) · [Все 34 инструмента](docs/tools.md) · [Параметры новых инструментов](docs/checks.md) · [Переход с 1.1.0](docs/start.md#upgrade)
+**Обновление.** Сохраните `config.json` и служебное расширение `NI_Inspector` 1.0.1. Inspector можно использовать самостоятельно. Для контекста по графу, правил, проверки BSL и точек отладки нужен отдельно активированный [Атлас 1.9.0](https://neuro-1c.ru/products/16). С 1.8.0 остаются доступны прежние поиск, граф и карточки.
+
+[Переход с 1.9.1 и возврат](docs/start.md#upgrade) · [Проверки Excel, СКД и YAxUnit](docs/checks.md) · [История версий](CHANGELOG.md)
 
 [![Видео о разборе отчёта 1С](assets/cover.jpg)](https://neuro-1c.ru/products/7#product-video)
 

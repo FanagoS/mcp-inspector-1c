@@ -1,0 +1,11 @@
+{
+  "features": {
+    "atlas": {
+      "program": "<ATLAS_EXE>",
+      "sha256": "<ATLAS_EXE_SHA256>",
+      "project": "demo",
+      "home": "<ATLAS_HOME>",
+      "platform_bin": "<PLATFORM_BIN>"
+    }
+  }
+}
