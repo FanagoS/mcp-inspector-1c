@@ -4,6 +4,10 @@
 
 MCP Inspector подключает ИИ-ассистента к локальной выгрузке XML и BSL и к опубликованной базе 1С. Через MCP доступны поиск по коду, анализ метаданных, запросы к данным и диагностика отчётов.
 
+[![Инфостарт](assets/infostart-logo.svg)](https://infostart.ru/1c/articles/2896820/)
+
+[Как я учу ИИ разбираться в самописной 1С с 1,5 млн строк кода](https://infostart.ru/1c/articles/2896820/) · Материал готовится к публикации.
+
 **[Открыть на сайте](https://neuro-1c.ru/products/7) · [Быстрый старт](docs/start.md) · [Скачать примеры ZIP](https://github.com/FanagoS/mcp-inspector-1c/releases/download/v1.10.0/mcp-inspector-1c-starter.zip) · [Вопросы и ошибки](https://github.com/FanagoS/mcp-inspector-1c/issues/new/choose)**
 
 ## [Что нового в 1.10.0](https://github.com/FanagoS/mcp-inspector-1c/releases/tag/v1.10.0)
